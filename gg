@@ -1,0 +1,103 @@
+<html>
+    <head>
+        <title>Login form</title>
+        <style>
+            body{
+                background: silver url(cool.jpg) center/ cover no-repeat fixed;
+                backdrop-filter: blur(8px);
+                margin: 0 0 0 0;
+            }
+            .main{
+                position: relative;
+                top: 10rem;
+                width: 24rem;
+                height: 22rem;
+                left: 37vw;
+                background-color: rgb(40, 39, 34);
+                border-radius: 15px;
+            }
+            h1{
+                position: relative;
+                top: 15;
+                margin-left: 6vw;
+                font-size: 35px;
+                color: whitesmoke;
+                font-weight: 100;
+                font-family: monospace;
+            }
+            form{
+                padding: 2rem;
+                line-gap-override: inherit;
+                font-family:fantasy;
+            }
+            input[type="text"],[type="password"] {
+                width: 20vw;
+                height: 5vh;
+                padding: 1.2rem;
+                background-color: rgb(40, 39, 34);
+                font-family: cursive;
+                font-weight: 30;
+                font-size: larger;
+                margin-bottom: 1rem;
+                border-style: none;
+                border-bottom: 2.7px solid rgb(26, 144, 247);
+                outline: none;
+                border-radius:10px;
+                color: white;
+            }
+            input[type="text"]:hover,input[type="password"]:hover{
+                background-color: aquamarine;
+                color: rgb(52, 48, 48);
+                cursor: pointer;
+            }
+            input[type="submit"]{
+                border-radius: 15px;
+                background-color: rgb(245, 175, 90);
+                margin-left: 5rem;
+                width: 8rem;
+                height:2.3rem;
+                font-family: monospace;
+                font-size: x-large;
+                font-weight: 30;
+                font-style: italic;
+                cursor:grab;
+            }
+            input[type="submit"]:hover,[type="reset"]:hover{
+                color: azure;
+                background-color:cadetblue;
+            }
+            input[type="reset"]{
+                width: 4rem;
+                position: relative;
+                left: 6.7rem;
+                bottom: 0.6rem;
+                border-radius: 8px;
+                background-color: rgb(251, 127, 127);
+                font-family: monospace;
+                font-style: italic;
+                cursor:cell;
+            }
+            a{
+                color:aqua;
+                font-family: monospace;
+                text-decoration: none;
+            }
+        </style>
+    </head>
+<body>
+    <div class="main">
+        <h1>Login Form</h1>
+        <form action="#">
+            <input type="text" placeholder="Username" required> <br><br>
+            
+            <input type="password" placeholder="Password" required> <br><br>
+            
+            <a href="">Forgot Password?</a> <br> <br>
+            
+            <input type="submit" value="login"> <br><br>
+            
+            <input type="reset" value="Reset"> 
+        </form>
+    </div>
+</body>
+</html>
